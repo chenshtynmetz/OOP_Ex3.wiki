@@ -15,3 +15,11 @@
 
 ## Shortest Path
  <img width="436" alt="image" src="https://user-images.githubusercontent.com/80433297/147486805-382d67dc-206e-4cb3-8d46-c8f4e9172a02.png">
+
+### Computer specification: <br />
+Operating system: Windows <br /> 
+Processor model: i5 <br />
+Memory: 16 GB <br />
+
+
+ 
