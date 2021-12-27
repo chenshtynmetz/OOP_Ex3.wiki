@@ -1,5 +1,3 @@
-this is our result!
-
 ## Load
  <img width="443" alt="image" src="https://user-images.githubusercontent.com/80433297/147484408-bc50ad65-160c-468e-a974-db665abeb385.png">
 
@@ -8,6 +6,8 @@ this is our result!
 
 ## Center Point
  <img width="410" alt="image" src="https://user-images.githubusercontent.com/80433297/147486034-99d6381e-e80a-427c-8019-b6cb61f305da.png">
+ for 10000 Nodes Graph the Java program is timeout
+ for 100000 Nodes Graph both Java and Python programs is timeout
 
 ## TSP
  <img width="412" alt="image" src="https://user-images.githubusercontent.com/80433297/147487162-25f21abb-87c6-40c4-8a05-b0dc76905043.png"> 
