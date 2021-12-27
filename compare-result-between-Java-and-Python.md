@@ -5,8 +5,9 @@
  <img width="400" alt="image" src="https://user-images.githubusercontent.com/80433297/147485292-b1cac1a6-6532-4235-9ce7-d36cf3f2afe9.png">
 
 ## Center Point
- <img width="410" alt="image" src="https://user-images.githubusercontent.com/80433297/147486034-99d6381e-e80a-427c-8019-b6cb61f305da.png">
- for 10000 Nodes Graph the Java program is timeout
+ <img width="410" alt="image" src="https://user-images.githubusercontent.com/80433297/147486034-99d6381e-e80a-427c-8019-b6cb61f305da.png"> <br />
+
+ for 10000 Nodes Graph the Java program is timeout <br />
  for 100000 Nodes Graph both Java and Python programs is timeout
 
 ## TSP
