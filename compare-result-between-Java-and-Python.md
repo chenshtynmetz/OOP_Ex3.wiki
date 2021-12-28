@@ -1,7 +1,7 @@
 
 ### Computer specification: <br />
 Operating system: Windows <br /> 
-Processor model: i5 <br />
+Processor model: i5 10TH Gen <br />
 Memory: 16 GB <br />
 
 ## Load
